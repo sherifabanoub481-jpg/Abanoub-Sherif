@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>About Abanoub Sherif - My Programming Journey</title>
+    
+    <link rel="icon" type="image/jpeg" href="favicon.jpg">
+    
+    <meta name="description" content="Learn more about Abanoub Sherif, a dedicated programmer passionate about computer logic, web technologies, and building software solutions.">
+    <meta name="keywords" content="About Abanoub Sherif, programmer story, coding journey, developer portfolio">
+    <meta name="author" content="Abanoub Sherif">
+    
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background: linear-gradient(#111,#222);
+            min-height: 100vh;
+            width: 100%;
+            color: #fff;
+            position: relative;
+            overflow-x: hidden;
+        }
+        body::after {
+            content: "";
+            width: 100%;
+            height: 100%;
+            background: rgb(20, 70, 87);
+            position: absolute;
+            top: 0;
+            left: 0;
+            clip-path: circle(40% at right 70%);
+            z-index: -1;
+        }
+        .container {
+            width: 80%;
+            margin: auto;
+            padding-bottom: 50px;
+        }
+        
+        /* تنسيق الهيدر الموحد ليجمع بين اللوجو واسمك */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+        }
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+        }
+        nav .logo-img {
+            height: 55px;
+            width: auto;
+            border-radius: 6px;
+            transition: 0.3s ease;
+            cursor: pointer;
+        }
+        .logo-text {
+            color: lightblue;
+            font-size: 22px;
+            font-weight: bold;
+            letter-spacing: 0.5px;
+            transition: 0.3s ease;
+        }
+        .logo-container:hover .logo-img {
+            transform: scale(1.05);
+            filter: drop-shadow(0 0 8px rgba(0, 255, 255, 0.6));
+        }
+        .logo-container:hover .logo-text {
+            color: aqua;
+            text-shadow: 0 0 8px rgba(0, 255, 255, 0.4);
+        }
+        
+        nav ul li {
+            display: inline-block;
+            margin: 0 12px;
+        }
+        nav ul li a {
+            color: lightblue;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: 500;
+            transition: 0.3s ease;
+            position: relative;
+            padding-bottom: 5px;
+        }
+        nav ul li a:hover {
+            color: aqua;
+        }
+        nav ul li a::after {
+            content: "";
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            background-color: aqua;
+            transition: 0.3s ease;
+        }
+        nav ul li a:hover::after {
+            width: 100%;
+        }
+        .hr {
+            border: 0;
+            height: 1px;
+            background: linear-gradient(to right, aqua, transparent);
+            margin-bottom: 40px;
+        }
+        .about-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .about-header h1 {
+            color: lightblue;
+            font-size: 42px;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+        .about-header h3 {
+            color: #ccc;
+            font-size: 20px;
+            font-weight: 400;
+        }
+        
+        .journey-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr); 
+            gap: 25px; 
+            margin-top: 35px;
+        }
+        .journey-box {
+            background: rgba(255, 255, 255, 0.05);
+            border-left: 4px solid aqua;
+            padding: 25px;
+            border-radius: 0 8px 8px 0;
+            transition: 0.3s ease;
+        }
+        .journey-box:hover {
+            transform: translateY(-5px); 
+            background: rgba(255, 255, 255, 0.08);
+            box-shadow: 0 5px 15px rgba(0, 255, 255, 0.1);
+        }
+        .journey-box h2 {
+            color: aqua;
+            font-size: 22px;
+            margin-bottom: 12px;
+        }
+        .journey-box p {
+            color: #e0e0e0;
+            font-size: 16px;
+            line-height: 1.6;
+        }
+        .full-width-box {
+            grid-column: span 2;
+            border-left-color: lightblue;
+        }
+        @media (max-width: 768px) {
+            .journey-grid {
+                grid-template-columns: 1fr;
+            }
+            .full-width-box {
+                grid-column: span 1;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <nav>
+            <a href="index.html" class="logo-container">
+                <img src="favicon.jpg" alt="Abanoub Sherif" class="logo-img">
+                <span class="logo-text">Abanoub Sherif</span>
+            </a>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index2.html">About Me</a></li>
+                <li><a href="index3.html">Contact Me</a></li>
+            </ul>
+        </nav>
+        <hr class="hr">
+        
+        <div class="about-header">
+            <h1>About Me</h1>
+            <h3>Hello, I'm Abanoub Sherif. I am a passionate programmer.</h3>
+        </div>
+
+        <div class="journey-grid">
+            <div class="journey-box">
+                <h2>🚀 The Spark</h2>
+                <p>My fascination with technology started with a deep curiosity about computers and how things work behind the screen. Whether it was playing video games or using daily software, I always wanted to know the 'how' and 'why'. That curiosity is what drove me to move from just using technology to actually building it.</p>
+            </div>
+
+            <div class="journey-box">
+                <h2>📚 First Steps & Learning</h2>
+                <p>I began exploring the world of programming, diving into learning the fundamentals of code, understanding logic, and figuring out how developers think. I spent countless hours exploring resources, tutorials, getting comfortable with setting up my development environment on Windows, and experimenting with my very first lines of code.</p>
+            </div>
+
+            <div class="journey-box full-width-box">
+                <h2>💻 Hardware & OS Customization</h2>
+                <p>Beyond writing code, I have a massive passion for computer systems and architecture. I love researching hardware specifications, legacy laptop maintenance, and components optimization—like evaluating RAM upgrades, SSD installation options, and thermal efficiency. Additionally, I enjoy tuning, tweaking, and optimizing operating systems like Windows 10 and Windows 7 to achieve peak performance for development environments and heavy system tasks.</p>
+            </div>
+
+            <div class="journey-box">
+                <h2>🛠️ Bringing Ideas to Life</h2>
+                <p>To me, programming is all about practice. The most exciting part of my journey was moving from tutorials to building real projects. I started coding websites, managing data, and using modern platforms like Firebase and Netlify to deploy my projects and bring them to life on the web.</p>
+            </div>
+
+            <div class="journey-box">
+                <h2>🎯 Looking Ahead</h2>
+                <p>My programming journey is just getting started. I am constantly learning, exploring new technologies, and sharpening my skills. My goal is to keep building bigger, smarter projects and to never stop growing as a developer.</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

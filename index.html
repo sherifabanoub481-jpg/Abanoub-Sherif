@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Abanoub Sherif - Creative Developer </title>
+    
+    <link rel="icon" type="image/jpeg" href="favicon.jpg">
+    
+    <meta name="description" content="Welcome to the official personal portfolio of Abanoub Sherif. Discover my programming journey, web development projects, and tech exploration.">
+    <meta name="keywords" content="Abanoub Sherif, abanoub sherif website, abanoub, creative developer, portfolio, netlify, web design">
+    <meta name="author" content="Abanoub Sherif">
+    
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background: linear-gradient(#111,#222);
+            min-height: 100vh;
+            width: 100%;
+            color: #fff;
+            position: relative;
+            overflow-x: hidden;
+        }
+        body::after {
+            content: "";
+            width: 100%;
+            height: 100%;
+            background: rgb(20, 70, 87);
+            position: absolute;
+            top: 0;
+            left: 0;
+            clip-path: circle(40% at right 70%);
+            z-index: -1;
+        }
+        .container {
+            width: 80%;
+            margin: auto;
+            padding-bottom: 50px;
+        }
+        
+        /* تنسيق الهيدر الموحد ليجمع بين اللوجو واسمك */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+        }
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+        }
+        nav .logo-img {
+            height: 55px;
+            width: auto;
+            border-radius: 6px;
+            transition: 0.3s ease;
+            cursor: pointer;
+        }
+        .logo-text {
+            color: lightblue;
+            font-size: 22px;
+            font-weight: bold;
+            letter-spacing: 0.5px;
+            transition: 0.3s ease;
+        }
+        .logo-container:hover .logo-img {
+            transform: scale(1.05);
+            filter: drop-shadow(0 0 8px rgba(0, 255, 255, 0.6));
+        }
+        .logo-container:hover .logo-text {
+            color: aqua;
+            text-shadow: 0 0 8px rgba(0, 255, 255, 0.4);
+        }
+        
+        nav ul li {
+            display: inline-block;
+            margin: 0 12px;
+        }
+        nav ul li a {
+            color: lightblue;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: 500;
+            transition: 0.3s ease;
+            position: relative;
+            padding-bottom: 5px;
+        }
+        nav ul li a:hover {
+            color: aqua;
+        }
+        nav ul li a::after {
+            content: "";
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            background-color: aqua;
+            transition: 0.3s ease;
+        }
+        nav ul li a:hover::after {
+            width: 100%;
+        }
+        .hr {
+            border: 0;
+            height: 1px;
+            background: linear-gradient(to right, aqua, transparent);
+            margin-bottom: 60px;
+        }
+        .hero-content {
+            margin-top: 60px;
+            max-width: 600px;
+            animation: fadeIn 1.2s ease-out;
+        }
+        .hero-content h1 {
+            font-size: 50px;
+            color: lightblue;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+            letter-spacing: 1px;
+        }
+        .hero-content h3 {
+            font-size: 24px;
+            color: aqua;
+            margin-bottom: 20px;
+            font-weight: 400;
+            min-height: 36px;
+        }
+        .cursor {
+            font-weight: bold;
+            color: lightblue;
+            animation: blink 0.7s infinite;
+        }
+        .hero-content p {
+            font-size: 18px;
+            line-height: 1.6;
+            color: #ccc;
+            margin-bottom: 30px;
+        }
+        .btn {
+            display: inline-block;
+            padding: 12px 28px;
+            background: aqua;
+            color: #111;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            transition: 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0, 255, 255, 0.2);
+        }
+        .btn:hover {
+            background: lightblue;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(0, 255, 255, 0.4);
+        }
+        
+        .skills-section {
+            margin-top: 80px;
+            animation: fadeIn 1.5s ease-out;
+        }
+        .skills-section h2 {
+            color: lightblue;
+            font-size: 28px;
+            text-transform: uppercase;
+            margin-bottom: 25px;
+            border-left: 4px solid aqua;
+            padding-left: 10px;
+        }
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            gap: 20px;
+        }
+        .skill-card {
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(0, 255, 255, 0.1);
+            padding: 20px;
+            text-align: center;
+            border-radius: 8px;
+            font-weight: 600;
+            color: #ccc;
+            transition: 0.3s ease;
+        }
+        .skill-card:hover {
+            transform: translateY(-5px);
+            background: rgba(0, 255, 255, 0.05);
+            border-color: aqua;
+            color: aqua;
+            box-shadow: 0 5px 15px rgba(0, 255, 255, 0.15);
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes blink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <nav>
+            <a href="index.html" class="logo-container">
+                <img src="favicon.jpg" alt="Abanoub Sherif" class="logo-img">
+                <span class="logo-text">Abanoub Sherif</span>
+            </a>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index2.html">About Me</a></li>
+                <li><a href="index3.html">Contact Me</a></li>
+            </ul>
+        </nav>
+        <hr class="hr">
+
+        <div class="hero-content">
+            <h1>Creative Developer</h1>
+            <h3><span id="typewriter"></span><span class="cursor">|</span></h3>
+            <p>Welcome to my personal portfolio! I am a passionate developer who loves crafting clean web experiences, solving complex technical puzzles, and continuously exploring new concepts in the coding world.</p>
+            <a href="index2.html" class="btn">Explore My Journey</a>
+        </div>
+
+        <div class="skills-section">
+            <h2>My Tech Stack & Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-card">HTML5</div>
+                <div class="skill-card">CSS3</div>
+                <div class="skill-card">JavaScript</div>
+                <div class="skill-card">Firebase</div>
+                <div class="skill-card">Netlify</div>
+                <div class="skill-card">Windows OS</div>
+                <div class="skill-card">Hardware Info</div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const words = ["Building the future with code", "Creative Web Developer"];
+        let i = 0;
+        let timer;
+
+        function typingEffect() {
+            let word = words[i].split("");
+            var loopTyping = function() {
+                if (word.length > 0) {
+                    document.getElementById('typewriter').innerHTML += word.shift();
+                } else {
+                    setTimeout(deletingEffect, 2000);
+                    return false;
+                }
+                timer = setTimeout(loopTyping, 100);
+            };
+            loopTyping();
+        }
+
+        function deletingEffect() {
+            let word = words[i].split("");
+            var loopDeleting = function() {
+                if (word.length > 0) {
+                    word.pop();
+                    document.getElementById('typewriter').innerHTML = word.join("");
+                } else {
+                    if (words.length > (i + 1)) {
+                        i++;
+                    } else {
+                        i = 0;
+                    }
+                    setTimeout(typingEffect, 500);
+                    return false;
+                }
+                timer = setTimeout(loopDeleting, 50);
+            };
+            loopDeleting();
+        }
+
+        document.addEventListener("DOMContentLoaded", function() {
+            typingEffect();
+        });
+    </script>
+    <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-P287MC91QC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-P287MC91QC');
+</script>
+</body>
+</html>
